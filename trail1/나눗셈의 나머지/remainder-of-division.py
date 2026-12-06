@@ -1,5 +1,5 @@
 a, b = map(int, input().split())
-c, d = float('inf'), float('inf')
+c, d = 0, 0
 cnt = dict()
 
 while True:
@@ -15,6 +15,5 @@ while True:
 
 sum_num = 0
 for x in cnt.values():
-  # print(x, y)
   sum_num += x**2
 print(sum_num)
